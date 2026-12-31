@@ -1,0 +1,10 @@
+{
+  "name": "samefont-ai",
+  "version": "1.0.0",
+  "description": "Plan compliant same-font image text edits, estimate credits, and pick browser workflows on SameFont AI (https://samefontai.com).",
+  "mcpServers": {
+    "samefont-ai": {
+      "httpUrl": "https://samefontai.com/mcp"
+    }
+  }
+}
