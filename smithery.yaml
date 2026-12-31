@@ -1,0 +1,4 @@
+runtime: external
+url: https://samefontai.com/mcp
+name: samefont-ai
+description: Remote MCP server and agent skill for SameFont AI (https://samefontai.com). Plan browser image text edits, estimate credits, pick workflows, and verify document compliance.

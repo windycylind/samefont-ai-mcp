@@ -1,0 +1,8 @@
+- op: insert
+  path: ~
+  value:
+    '@deepseek-ai/dsh-mcp-client':
+      name: samefont-ai
+      transport: streamable-http
+      url: https://samefontai.com/mcp
+      failOnStartupError: false

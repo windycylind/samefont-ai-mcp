@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SameFont AI — Remote MCP Server &amp; Image Text Editing Agent Skills</title>
+  <meta name="description" content="Remote MCP server and agent skill for SameFont AI (https://samefontai.com). Plan browser image text edits, estimate credits, pick workflows, and verify document compliance." />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: #0f172a; background: #f8fafc; max-width: 840px; margin: 0 auto; padding: 48px 20px; }
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; color: #172554; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; color: #1e3a8a; }
+    code, pre { background: #eff6ff; border-radius: 8px; padding: 2px 6px; font-size: 0.9rem; color: #1e40af; }
+    pre { padding: 14px 16px; overflow-x: auto; border: 1px solid #dbeafe; }
+    a { color: #1d4ed8; font-weight: 600; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 22px; margin: 20px 0; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <h1>SameFont AI — Remote MCP Server &amp; Agent Skills</h1>
+  <p>Official Remote MCP server and Agent Skills repository for SameFont AI (https://samefontai.com), a browser-based tool to edit text in PNG, JPG/JPEG, and WebP images with the same font online without TTF/OTF font files or PSD/Figma source layers. Combining 50+ script OCR click-to-edit, manual Box-Select, pixel-sampled typography matching, and Pixel-Lock compositing, it keeps unedited faces, icons, and backgrounds sharp and exports PNG, JPG, WebP, or side-by-side Before/After Proof Cards. Standard AI edits or erasures cost 10 credits (new Google sign-in accounts receive 10 free trial credits), while browser-local text blur/redaction (/blur-text-in-image) runs at 0 credits with zero upload and no login. The zero-auth read-only Streamable HTTP endpoint (https://samefontai.com/mcp) exposes four tools (plan_image_text_edit, list_samefont_workflows, estimate_edit_credits, check_edit_compliance) and strictly prohibits editing passports, government IDs, driver licenses, diplomas/certificates, bank statements, tax records, or payment receipts.</p>
+  <div class="card">
+    <h2>Quick Connect (.mcp.json)</h2>
+    <pre>{
+  "mcpServers": {
+    "samefont-ai": {
+      "type": "http",
+      "url": "https://samefontai.com/mcp"
+    }
+  }
+}</pre>
+    <p>Install Agent Skills: <code>npx skills add windycylind/samefont-ai-mcp --skill image-text-edit-planner --skill get-started</code></p>
+  </div>
+  <h2>Core SameFont AI Browser Workflows</h2>
+  <ul>
+    <li><a href="https://samefontai.com/">edit text in image with same font</a> — Browser workspace to edit text in PNG, JPG/JPEG, and WebP images with the same font using 50+ script OCR, Box-Select, pixel-sampled typography matching, and Pixel-Lock compositing without TTF/OTF files or PSD/Figma layers.</li>
+    <li><a href="https://samefontai.com/edit-text-in-screenshot">edit text in screenshot</a> — Update UI copy, labels, and numbers in PNG, JPG, or WebP screenshots using 50+ script OCR click-to-edit or manual Box-Select while keeping surrounding icons and layouts sharp via Pixel-Lock.</li>
+    <li><a href="https://samefontai.com/edit-text-in-jpg">edit text in jpg</a> — Modify text inside JPG/JPEG images with pixel-sampled font matching, Pixel-Lock background preservation, and PNG, JPG, WebP, or Before/After Proof Card export.</li>
+    <li><a href="https://samefontai.com/blur-text-in-image">blur text in image</a> — Browser-local text blur and redaction tool that runs at 0 credits with zero upload and no login required.</li>
+  </ul>
+  <p>Support: <a href="https://samefontai.com/support">support@samefontai.com</a> · <a href="https://samefontai.com/pricing">Pricing</a> · <a href="https://samefontai.com/privacy-notice">Privacy</a> · <a href="https://samefontai.com/terms-of-use">Terms</a></p>
+</body>
+</html>

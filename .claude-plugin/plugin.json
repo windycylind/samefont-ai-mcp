@@ -1,0 +1,21 @@
+{
+  "name": "samefont-ai",
+  "version": "1.0.0",
+  "description": "Remote MCP server and agent skill for SameFont AI (https://samefontai.com). Plan browser image text edits, estimate credits, pick workflows, and verify document compliance.",
+  "author": {
+    "name": "SameFont AI",
+    "url": "https://samefontai.com"
+  },
+  "homepage": "https://samefontai.com",
+  "repository": "https://github.com/windycylind/samefont-ai-mcp",
+  "license": "MIT",
+  "keywords": [
+    "image-text-editor",
+    "font-matching",
+    "ocr",
+    "pixel-lock",
+    "privacy-blur",
+    "mcp"
+  ],
+  "mcpServers": "../.mcp.json"
+}

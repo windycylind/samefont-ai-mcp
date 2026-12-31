@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.samefontai/samefont-ai",
+  "title": "SameFont AI",
+  "description": "Plan image text edits, workflows, credit estimates, and compliance for SameFont AI.",
+  "websiteUrl": "https://samefontai.com",
+  "repository": {
+    "url": "https://github.com/windycylind/samefont-ai-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://samefontai.com/mcp"
+    }
+  ]
+}

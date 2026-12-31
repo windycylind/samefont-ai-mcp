@@ -1,0 +1,17 @@
+{
+  "name": "samefont-ai",
+  "owner": {
+    "name": "SameFont AI",
+    "email": "support@samefontai.com"
+  },
+  "metadata": {
+    "description": "Remote MCP server and agent skill for SameFont AI (https://samefontai.com). Plan browser image text edits, estimate credits, pick workflows, and verify document compliance."
+  },
+  "plugins": [
+    {
+      "name": "samefont-ai",
+      "source": "./",
+      "description": "Remote MCP server and agent skill for SameFont AI (https://samefontai.com). Plan browser image text edits, estimate credits, pick workflows, and verify document compliance."
+    }
+  ]
+}

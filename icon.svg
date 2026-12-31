@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ifeBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="52%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="ifeCursor" x1="38" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded Studio Squircle -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#ifeBg)"/>
+  <rect x="3" y="3" width="58" height="58" rx="14" stroke="#93C5FD" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <!-- Subtle Image-Frame Selection Corner Brackets -->
+  <path d="M11 18V13C11 11.8954 11.8954 11 13 11H18" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M46 11H51C52.1046 11 53 11.8954 53 13V18" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M11 46V51C11 52.1046 11.8954 53 13 53H18" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M53 46V51C53 52.1046 52.1046 53 51 53H46" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Sculpted White Display-Serif 'T' Glyph (Pure Vector Path) -->
+  <path d="M14.5 17.5H37.5V24.5H34.2L33.6 21.3H28.4V42.8L31.8 43.3V46.5H20.2V43.3L23.6 42.8V21.3H18.4L17.8 24.5H14.5V17.5Z" fill="#FFFFFF"/>
+
+  <!-- Golden Precision Text-Edit I-Beam Cursor -->
+  <rect x="39" y="16.5" width="10.5" height="3.4" rx="1.7" fill="url(#ifeCursor)"/>
+  <rect x="42.55" y="18.5" width="3.4" height="27" rx="1.2" fill="url(#ifeCursor)"/>
+  <rect x="39" y="44.1" width="10.5" height="3.4" rx="1.7" fill="url(#ifeCursor)"/>
+</svg>
