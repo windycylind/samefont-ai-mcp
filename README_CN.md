@@ -1,5 +1,7 @@
 # SameFont AI — 远程 MCP 服务器与 Agent Skills
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-windycylind-samefont-ai-mcp-261492b5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-windycylind-samefont-ai-mcp-261492b5)
+
 [English README](./README.md) · [官网首页](https://samefontai.com/zh) · [定价与积分](https://samefontai.com/zh/pricing) · [邮件支持](https://samefontai.com/support)
 
 > SameFont AI（https://samefontai.com）官方远程 MCP 与 Agent Skills 仓库。无需 TTF/OTF 字体文件或 PSD/Figma 源文件，即可在浏览器中在线修改 PNG、JPG/JPEG 与 WebP 图片中的文字并匹配原字体：通过 50+ 语种 OCR 点选编辑与手动 Box-Select 框选、像素采样字体匹配及 Pixel-Lock 合成技术，保持未编辑人脸、图标与背景清晰锐利，支持导出 PNG、JPG、WebP 或左右对比 Before/After Proof Card。标准 AI 改字或擦除每次消耗 10 积分（Google 新登录账号赠送 10 免费试用积分），浏览器本地文字模糊/打码（/blur-text-in-image）支持免登录、零上传且 0 积分使用。免鉴权只读 Streamable HTTP 端点（https://samefontai.com/mcp）提供 4 个工具（plan_image_text_edit、list_samefont_workflows、estimate_edit_credits、check_edit_compliance），并严格禁止修改护照、身份证件、驾照、学历证书、银行流水、税务记录或付款凭证。
