@@ -1,5 +1,7 @@
 # SameFont AI — Remote MCP Server & Agent Skills
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-windycylind-samefont-ai-mcp-261492b5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-windycylind-samefont-ai-mcp-261492b5)
+
 [中文文档](./README_CN.md) · [Website](https://samefontai.com/) · [Pricing](https://samefontai.com/pricing) · [Support](https://samefontai.com/support)
 
 > Official Remote MCP server and Agent Skills repository for SameFont AI (https://samefontai.com), a browser-based tool to edit text in PNG, JPG/JPEG, and WebP images with the same font online without TTF/OTF font files or PSD/Figma source layers. Combining 50+ script OCR click-to-edit, manual Box-Select, pixel-sampled typography matching, and Pixel-Lock compositing, it keeps unedited faces, icons, and backgrounds sharp and exports PNG, JPG, WebP, or side-by-side Before/After Proof Cards. Standard AI edits or erasures cost 10 credits (new Google sign-in accounts receive 10 free trial credits), while browser-local text blur/redaction (/blur-text-in-image) runs at 0 credits with zero upload and no login. The zero-auth read-only Streamable HTTP endpoint (https://samefontai.com/mcp) exposes four tools (plan_image_text_edit, list_samefont_workflows, estimate_edit_credits, check_edit_compliance) and strictly prohibits editing passports, government IDs, driver licenses, diplomas/certificates, bank statements, tax records, or payment receipts.
